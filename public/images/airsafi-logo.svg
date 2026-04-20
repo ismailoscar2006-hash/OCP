@@ -1,0 +1,60 @@
+<svg width="560" height="180" viewBox="0 0 560 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="airFlowGradient" x1="140" y1="46" x2="430" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#22C55E" />
+    </linearGradient>
+    <filter id="airGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Factory mark -->
+  <g transform="translate(8 18)">
+    <path d="M14 112H138V58L108 72V47L74 62V40L14 58V112Z" fill="#1F2937" />
+    <rect x="24" y="30" width="16" height="30" rx="2.5" fill="#1F2937" />
+    <rect x="52" y="18" width="16" height="42" rx="2.5" fill="#1F2937" />
+    <rect x="80" y="26" width="16" height="34" rx="2.5" fill="#1F2937" />
+    <rect x="29" y="81" width="14" height="10" rx="2" fill="#3B82F6" opacity="0.65" />
+    <rect x="54" y="81" width="14" height="10" rx="2" fill="#3B82F6" opacity="0.65" />
+    <rect x="79" y="81" width="14" height="10" rx="2" fill="#3B82F6" opacity="0.65" />
+  </g>
+
+  <!-- Airflow -->
+  <g stroke="url(#airFlowGradient)" stroke-width="5" stroke-linecap="round" fill="none" filter="url(#airGlow)">
+    <path d="M140 72C174 57 206 53 239 58C268 63 295 77 324 82C353 86 382 79 409 65">
+      <animate attributeName="d" dur="5.5s" repeatCount="indefinite"
+        values="
+          M140 72C174 57 206 53 239 58C268 63 295 77 324 82C353 86 382 79 409 65;
+          M140 74C174 54 209 49 241 56C270 62 295 79 323 84C352 89 380 82 409 67;
+          M140 72C174 57 206 53 239 58C268 63 295 77 324 82C353 86 382 79 409 65
+        " />
+    </path>
+    <path d="M143 88C177 73 209 69 243 74C272 78 300 92 329 97C357 101 385 94 413 80" opacity="0.92">
+      <animate attributeName="d" dur="6.2s" repeatCount="indefinite"
+        values="
+          M143 88C177 73 209 69 243 74C272 78 300 92 329 97C357 101 385 94 413 80;
+          M143 90C177 70 210 65 244 72C273 78 301 94 329 99C358 104 385 97 413 83;
+          M143 88C177 73 209 69 243 74C272 78 300 92 329 97C357 101 385 94 413 80
+        " />
+    </path>
+    <path d="M145 104C179 90 212 87 246 91C275 96 302 109 331 113C359 118 387 111 415 98" opacity="0.72">
+      <animate attributeName="d" dur="6.8s" repeatCount="indefinite"
+        values="
+          M145 104C179 90 212 87 246 91C275 96 302 109 331 113C359 118 387 111 415 98;
+          M145 106C179 88 214 83 247 89C276 95 304 111 332 116C360 121 387 114 415 101;
+          M145 104C179 90 212 87 246 91C275 96 302 109 331 113C359 118 387 111 415 98
+        " />
+    </path>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="420" y="104" font-family="Outfit, Inter, Arial, sans-serif" font-size="50" font-weight="800"
+    fill="url(#airFlowGradient)" letter-spacing="0.3">
+    AirSafi
+  </text>
+</svg>
